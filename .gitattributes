@@ -1,0 +1,12 @@
+* text=auto
+
+*.slnx text eol=crlf
+*.vcxproj text eol=crlf
+*.vcxproj.filters text eol=crlf
+*.props text eol=crlf
+*.targets text eol=crlf
+*.ini text eol=crlf
+*.md text eol=lf
+*.cpp text eol=crlf
+*.h text eol=crlf
+*.txt text eol=lf
